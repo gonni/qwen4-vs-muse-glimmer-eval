@@ -1,0 +1,50 @@
+{
+ "s01-think-0": {
+  "A": "qwen4",
+  "B": "muse"
+ },
+ "s01-think-1": {
+  "A": "qwen4",
+  "B": "muse"
+ },
+ "s01-think-2": {
+  "A": "qwen4",
+  "B": "muse"
+ },
+ "s02-think-0": {
+  "A": "muse",
+  "B": "qwen4"
+ },
+ "s02-think-1": {
+  "A": "muse",
+  "B": "qwen4"
+ },
+ "s02-think-2": {
+  "A": "muse",
+  "B": "qwen4"
+ },
+ "s03-think-0": {
+  "A": "qwen4",
+  "B": "muse"
+ },
+ "s03-think-1": {
+  "A": "muse",
+  "B": "qwen4"
+ },
+ "s03-think-2": {
+  "A": "muse",
+  "B": "qwen4"
+ },
+ "s04-think-0": {
+  "A": "qwen4",
+  "B": "muse"
+ },
+ "s04-think-1": {
+  "A": "muse",
+  "B": "qwen4"
+ },
+ "s04-think-2": {
+  "A": "qwen4",
+  "B": "muse"
+ }
+}

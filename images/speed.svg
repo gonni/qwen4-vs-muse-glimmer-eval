@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 254" role="img" aria-label="생성 속도 (토큰/초, 합계)" font-family="Pretendard,'Apple SD Gothic Neo','Noto Sans KR','Malgun Gothic',sans-serif"><rect width="760" height="254" rx="10" fill="#ffffff"/><text x="20" y="30" font-size="17" font-weight="700" fill="#191919">생성 속도 (토큰/초, 합계)</text><text x="20" y="50" font-size="12" fill="#666">GPU 한 장(48GB) · 요청마다 1,024토큰 · 우리 운영 설정 그대로</text>
+<rect x="20" y="61" width="11" height="11" rx="2" fill="#257de0"/><text x="36" y="71" font-size="12.5" fill="#191919">Qwen4-35B-A3B</text>
+<rect x="170" y="61" width="11" height="11" rx="2" fill="#f47230"/><text x="186" y="71" font-size="12.5" fill="#191919">Muse Glimmer 1.5</text>
+<line x1="130.0" x2="130.0" y1="86" y2="226" stroke="#bdbdbd"/><text x="130.0" y="242" font-size="11" fill="#666" text-anchor="middle">0</text>
+<line x1="320.0" x2="320.0" y1="86" y2="226" stroke="#e9e9e9"/><text x="320.0" y="242" font-size="11" fill="#666" text-anchor="middle">500</text>
+<line x1="510.0" x2="510.0" y1="86" y2="226" stroke="#e9e9e9"/><text x="510.0" y="242" font-size="11" fill="#666" text-anchor="middle">1,000</text>
+<line x1="700.0" x2="700.0" y1="86" y2="226" stroke="#e9e9e9"/><text x="700.0" y="242" font-size="11" fill="#666" text-anchor="middle">1,500</text>
+<text x="120" y="113" font-size="13" fill="#191919" text-anchor="end">동시 1개</text>
+<path d="M130,92h73.4a4,4 0 0 1 4,4v7a4,4 0 0 1 -4,4h-73.4z" fill="#257de0"><title>Qwen4-35B-A3B · 동시 1개: 203.7</title></path><text x="213.4" y="104" font-size="11.5" fill="#191919">204</text>
+<path d="M130,109h19.2a4,4 0 0 1 4,4v7a4,4 0 0 1 -4,4h-19.2z" fill="#f47230"><title>Muse Glimmer 1.5 · 동시 1개: 61.1</title></path><text x="159.2" y="121" font-size="11.5" fill="#191919">61</text>
+<text x="120" y="159" font-size="13" fill="#191919" text-anchor="end">동시 8개</text>
+<path d="M130,138h329.5a4,4 0 0 1 4,4v7a4,4 0 0 1 -4,4h-329.5z" fill="#257de0"><title>Qwen4-35B-A3B · 동시 8개: 877.7</title></path><text x="469.5" y="150" font-size="11.5" fill="#191919">878</text>
+<path d="M130,155h143.6a4,4 0 0 1 4,4v7a4,4 0 0 1 -4,4h-143.6z" fill="#f47230"><title>Muse Glimmer 1.5 · 동시 8개: 388.5</title></path><text x="283.6" y="167" font-size="11.5" fill="#191919">388</text>
+<text x="120" y="205" font-size="13" fill="#191919" text-anchor="end">동시 16개</text>
+<path d="M130,184h512.8a4,4 0 0 1 4,4v7a4,4 0 0 1 -4,4h-512.8z" fill="#257de0"><title>Qwen4-35B-A3B · 동시 16개: 1,360.1</title></path><text x="652.8" y="196" font-size="11.5" fill="#191919">1,360</text>
+<path d="M130,201h230.2a4,4 0 0 1 4,4v7a4,4 0 0 1 -4,4h-230.2z" fill="#f47230"><title>Muse Glimmer 1.5 · 동시 16개: 616.3</title></path><text x="370.2" y="213" font-size="11.5" fill="#191919">616</text></svg>

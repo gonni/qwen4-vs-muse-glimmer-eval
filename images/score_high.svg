@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 484" role="img" aria-label="생각을 충분히 쓸 때 (둘 다 high)" font-family="Pretendard,'Apple SD Gothic Neo','Noto Sans KR','Malgun Gothic',sans-serif"><rect width="760" height="484" rx="10" fill="#ffffff"/><text x="20" y="30" font-size="17" font-weight="700" fill="#191919">생각을 충분히 쓸 때 (둘 다 high)</text><text x="20" y="50" font-size="12" fill="#666">100점 만점 · 분야마다 3번씩 돌린 평균</text>
+<rect x="20" y="61" width="11" height="11" rx="2" fill="#257de0"/><text x="36" y="71" font-size="12.5" fill="#191919">Qwen4-35B-A3B</text>
+<rect x="170" y="61" width="11" height="11" rx="2" fill="#f47230"/><text x="186" y="71" font-size="12.5" fill="#191919">Muse Glimmer 1.5</text>
+<line x1="130.0" x2="130.0" y1="86" y2="456" stroke="#bdbdbd"/><text x="130.0" y="472" font-size="11" fill="#666" text-anchor="middle">0</text>
+<line x1="272.5" x2="272.5" y1="86" y2="456" stroke="#e9e9e9"/><text x="272.5" y="472" font-size="11" fill="#666" text-anchor="middle">25</text>
+<line x1="415.0" x2="415.0" y1="86" y2="456" stroke="#e9e9e9"/><text x="415.0" y="472" font-size="11" fill="#666" text-anchor="middle">50</text>
+<line x1="557.5" x2="557.5" y1="86" y2="456" stroke="#e9e9e9"/><text x="557.5" y="472" font-size="11" fill="#666" text-anchor="middle">75</text>
+<line x1="700.0" x2="700.0" y1="86" y2="456" stroke="#e9e9e9"/><text x="700.0" y="472" font-size="11" fill="#666" text-anchor="middle">100</text>
+<text x="120" y="113" font-size="13" fill="#191919" text-anchor="end">문서 추론</text>
+<path d="M130,92h542.1a4,4 0 0 1 4,4v7a4,4 0 0 1 -4,4h-542.1z" fill="#257de0"><title>Qwen4-35B-A3B · 문서 추론: 95.8</title></path><text x="682.1" y="104" font-size="11.5" fill="#191919">96</text>
+<path d="M130,109h566.0a4,4 0 0 1 4,4v7a4,4 0 0 1 -4,4h-566.0z" fill="#f47230"><title>Muse Glimmer 1.5 · 문서 추론: 100.0</title></path><text x="706.0" y="121" font-size="11.5" fill="#191919">100</text>
+<text x="120" y="159" font-size="13" fill="#191919" text-anchor="end">긴 문맥</text>
+<path d="M130,138h542.1a4,4 0 0 1 4,4v7a4,4 0 0 1 -4,4h-542.1z" fill="#257de0"><title>Qwen4-35B-A3B · 긴 문맥: 95.8</title></path><text x="682.1" y="150" font-size="11.5" fill="#191919">96</text>
+<path d="M130,155h566.0a4,4 0 0 1 4,4v7a4,4 0 0 1 -4,4h-566.0z" fill="#f47230"><title>Muse Glimmer 1.5 · 긴 문맥: 100.0</title></path><text x="706.0" y="167" font-size="11.5" fill="#191919">100</text>
+<text x="120" y="205" font-size="13" fill="#191919" text-anchor="end">추출·선별</text>
+<path d="M130,184h542.1a4,4 0 0 1 4,4v7a4,4 0 0 1 -4,4h-542.1z" fill="#257de0"><title>Qwen4-35B-A3B · 추출·선별: 95.8</title></path><text x="682.1" y="196" font-size="11.5" fill="#191919">96</text>
+<path d="M130,201h566.0a4,4 0 0 1 4,4v7a4,4 0 0 1 -4,4h-566.0z" fill="#f47230"><title>Muse Glimmer 1.5 · 추출·선별: 100.0</title></path><text x="706.0" y="213" font-size="11.5" fill="#191919">100</text>
+<text x="120" y="251" font-size="13" fill="#191919" text-anchor="end">그림 검수</text>
+<path d="M130,230h566.0a4,4 0 0 1 4,4v7a4,4 0 0 1 -4,4h-566.0z" fill="#257de0"><title>Qwen4-35B-A3B · 그림 검수: 100.0</title></path><text x="706.0" y="242" font-size="11.5" fill="#191919">100</text>
+<path d="M130,247h566.0a4,4 0 0 1 4,4v7a4,4 0 0 1 -4,4h-566.0z" fill="#f47230"><title>Muse Glimmer 1.5 · 그림 검수: 100.0</title></path><text x="706.0" y="259" font-size="11.5" fill="#191919">100</text>
+<text x="120" y="297" font-size="13" fill="#191919" text-anchor="end">코딩</text>
+<path d="M130,276h479.4a4,4 0 0 1 4,4v7a4,4 0 0 1 -4,4h-479.4z" fill="#257de0"><title>Qwen4-35B-A3B · 코딩: 84.8</title></path><text x="619.4" y="288" font-size="11.5" fill="#191919">85</text>
+<path d="M130,293h566.0a4,4 0 0 1 4,4v7a4,4 0 0 1 -4,4h-566.0z" fill="#f47230"><title>Muse Glimmer 1.5 · 코딩: 100.0</title></path><text x="706.0" y="305" font-size="11.5" fill="#191919">100</text>
+<text x="120" y="343" font-size="13" fill="#191919" text-anchor="end">에이전트 코딩</text>
+<path d="M130,322h566.0a4,4 0 0 1 4,4v7a4,4 0 0 1 -4,4h-566.0z" fill="#257de0"><title>Qwen4-35B-A3B · 에이전트 코딩: 100.0</title></path><text x="706.0" y="334" font-size="11.5" fill="#191919">100</text>
+<path d="M130,339h566.0a4,4 0 0 1 4,4v7a4,4 0 0 1 -4,4h-566.0z" fill="#f47230"><title>Muse Glimmer 1.5 · 에이전트 코딩: 100.0</title></path><text x="706.0" y="351" font-size="11.5" fill="#191919">100</text>
+<text x="120" y="389" font-size="13" fill="#191919" text-anchor="end">도구 선택</text>
+<path d="M130,368h566.0a4,4 0 0 1 4,4v7a4,4 0 0 1 -4,4h-566.0z" fill="#257de0"><title>Qwen4-35B-A3B · 도구 선택: 100.0</title></path><text x="706.0" y="380" font-size="11.5" fill="#191919">100</text>
+<path d="M130,385h566.0a4,4 0 0 1 4,4v7a4,4 0 0 1 -4,4h-566.0z" fill="#f47230"><title>Muse Glimmer 1.5 · 도구 선택: 100.0</title></path><text x="706.0" y="397" font-size="11.5" fill="#191919">100</text>
+<text x="120" y="435" font-size="13" fill="#191919" text-anchor="end">시나리오</text>
+<path d="M130,414h556.3a4,4 0 0 1 4,4v7a4,4 0 0 1 -4,4h-556.3z" fill="#257de0"><title>Qwen4-35B-A3B · 시나리오: 98.3</title></path><text x="696.3" y="426" font-size="11.5" fill="#191919">98</text>
+<path d="M130,431h566.0a4,4 0 0 1 4,4v7a4,4 0 0 1 -4,4h-566.0z" fill="#f47230"><title>Muse Glimmer 1.5 · 시나리오: 100.0</title></path><text x="706.0" y="443" font-size="11.5" fill="#191919">100</text></svg>

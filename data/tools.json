@@ -1,0 +1,1710 @@
+[
+ {
+  "id": "a01",
+  "domain": "tool",
+  "kind": "도구 선택",
+  "system": "당신은 제작 보조 에이전트입니다. 필요하면 도구를 부르고, 꼭 필요한 값이 빠졌으면 도구를 부르지 말고 한국어로 되물으세요. 도구가 필요 없는 말에는 그냥 답하세요. 서로 독립된 일은 한 번에 함께 부르세요.",
+  "user": "images/hero.png 에서 배경만 눈 덮인 산으로 바꿔 줘.",
+  "tools": [
+   {
+    "type": "function",
+    "function": {
+     "name": "search_docs",
+     "description": "모아 둔 조사 문서를 검색한다. 이미 모은 자료에 대한 질문에 쓴다",
+     "parameters": {
+      "type": "object",
+      "properties": {
+       "query": {
+        "type": "string"
+       },
+       "from_date": {
+        "type": "string",
+        "description": "YYYY-MM-DD"
+       }
+      },
+      "required": [
+       "query"
+      ]
+     }
+    }
+   },
+   {
+    "type": "function",
+    "function": {
+     "name": "crawl_web",
+     "description": "새 웹 자료를 모으기 시작한다. 모아 둔 자료가 없을 때만 쓴다",
+     "parameters": {
+      "type": "object",
+      "properties": {
+       "topic": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "topic"
+      ]
+     }
+    }
+   },
+   {
+    "type": "function",
+    "function": {
+     "name": "make_image",
+     "description": "글에서 새 그림을 만든다",
+     "parameters": {
+      "type": "object",
+      "properties": {
+       "prompt": {
+        "type": "string"
+       },
+       "count": {
+        "type": "integer",
+        "description": "장 수, 기본 1"
+       }
+      },
+      "required": [
+       "prompt"
+      ]
+     }
+    }
+   },
+   {
+    "type": "function",
+    "function": {
+     "name": "edit_image",
+     "description": "이미 있는 그림 파일을 고친다",
+     "parameters": {
+      "type": "object",
+      "properties": {
+       "path": {
+        "type": "string"
+       },
+       "instruction": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "path",
+       "instruction"
+      ]
+     }
+    }
+   },
+   {
+    "type": "function",
+    "function": {
+     "name": "submit_job",
+     "description": "GPU 작업을 줄에 넣는다",
+     "parameters": {
+      "type": "object",
+      "properties": {
+       "name": {
+        "type": "string"
+       },
+       "profile": {
+        "type": "string",
+        "enum": [
+         "small3d",
+         "large3d",
+         "video",
+         "cpu"
+        ]
+       },
+       "priority": {
+        "type": "integer",
+        "description": "배경 30, 보통 50, 사용자 직접 지시 90"
+       }
+      },
+      "required": [
+       "name",
+       "profile"
+      ]
+     }
+    }
+   },
+   {
+    "type": "function",
+    "function": {
+     "name": "job_status",
+     "description": "작업 상태를 본다",
+     "parameters": {
+      "type": "object",
+      "properties": {
+       "name": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "name"
+      ]
+     }
+    }
+   },
+   {
+    "type": "function",
+    "function": {
+     "name": "cancel_job",
+     "description": "작업을 취소한다",
+     "parameters": {
+      "type": "object",
+      "properties": {
+       "name": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "name"
+      ]
+     }
+    }
+   }
+  ],
+  "gold": [
+   [
+    "edit_image",
+    {
+     "path": "images/hero.png"
+    }
+   ]
+  ],
+  "grader": "tool"
+ },
+ {
+  "id": "a02",
+  "domain": "tool",
+  "kind": "도구 선택",
+  "system": "당신은 제작 보조 에이전트입니다. 필요하면 도구를 부르고, 꼭 필요한 값이 빠졌으면 도구를 부르지 말고 한국어로 되물으세요. 도구가 필요 없는 말에는 그냥 답하세요. 서로 독립된 일은 한 번에 함께 부르세요.",
+  "user": "우리가 모아 둔 자료에서 2031년 7월 1일 이후의 보라매 화재 기사 찾아 줘.",
+  "tools": [
+   {
+    "type": "function",
+    "function": {
+     "name": "search_docs",
+     "description": "모아 둔 조사 문서를 검색한다. 이미 모은 자료에 대한 질문에 쓴다",
+     "parameters": {
+      "type": "object",
+      "properties": {
+       "query": {
+        "type": "string"
+       },
+       "from_date": {
+        "type": "string",
+        "description": "YYYY-MM-DD"
+       }
+      },
+      "required": [
+       "query"
+      ]
+     }
+    }
+   },
+   {
+    "type": "function",
+    "function": {
+     "name": "crawl_web",
+     "description": "새 웹 자료를 모으기 시작한다. 모아 둔 자료가 없을 때만 쓴다",
+     "parameters": {
+      "type": "object",
+      "properties": {
+       "topic": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "topic"
+      ]
+     }
+    }
+   },
+   {
+    "type": "function",
+    "function": {
+     "name": "make_image",
+     "description": "글에서 새 그림을 만든다",
+     "parameters": {
+      "type": "object",
+      "properties": {
+       "prompt": {
+        "type": "string"
+       },
+       "count": {
+        "type": "integer",
+        "description": "장 수, 기본 1"
+       }
+      },
+      "required": [
+       "prompt"
+      ]
+     }
+    }
+   },
+   {
+    "type": "function",
+    "function": {
+     "name": "edit_image",
+     "description": "이미 있는 그림 파일을 고친다",
+     "parameters": {
+      "type": "object",
+      "properties": {
+       "path": {
+        "type": "string"
+       },
+       "instruction": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "path",
+       "instruction"
+      ]
+     }
+    }
+   },
+   {
+    "type": "function",
+    "function": {
+     "name": "submit_job",
+     "description": "GPU 작업을 줄에 넣는다",
+     "parameters": {
+      "type": "object",
+      "properties": {
+       "name": {
+        "type": "string"
+       },
+       "profile": {
+        "type": "string",
+        "enum": [
+         "small3d",
+         "large3d",
+         "video",
+         "cpu"
+        ]
+       },
+       "priority": {
+        "type": "integer",
+        "description": "배경 30, 보통 50, 사용자 직접 지시 90"
+       }
+      },
+      "required": [
+       "name",
+       "profile"
+      ]
+     }
+    }
+   },
+   {
+    "type": "function",
+    "function": {
+     "name": "job_status",
+     "description": "작업 상태를 본다",
+     "parameters": {
+      "type": "object",
+      "properties": {
+       "name": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "name"
+      ]
+     }
+    }
+   },
+   {
+    "type": "function",
+    "function": {
+     "name": "cancel_job",
+     "description": "작업을 취소한다",
+     "parameters": {
+      "type": "object",
+      "properties": {
+       "name": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "name"
+      ]
+     }
+    }
+   }
+  ],
+  "gold": [
+   [
+    "search_docs",
+    {
+     "from_date": "2031-07-01",
+     "query": [
+      "보라매"
+     ]
+    }
+   ]
+  ],
+  "grader": "tool"
+ },
+ {
+  "id": "a03",
+  "domain": "tool",
+  "kind": "도구 선택",
+  "system": "당신은 제작 보조 에이전트입니다. 필요하면 도구를 부르고, 꼭 필요한 값이 빠졌으면 도구를 부르지 말고 한국어로 되물으세요. 도구가 필요 없는 말에는 그냥 답하세요. 서로 독립된 일은 한 번에 함께 부르세요.",
+  "user": "village-01 작업이랑 castle-02 작업, 지금 어떻게 되고 있어?",
+  "tools": [
+   {
+    "type": "function",
+    "function": {
+     "name": "search_docs",
+     "description": "모아 둔 조사 문서를 검색한다. 이미 모은 자료에 대한 질문에 쓴다",
+     "parameters": {
+      "type": "object",
+      "properties": {
+       "query": {
+        "type": "string"
+       },
+       "from_date": {
+        "type": "string",
+        "description": "YYYY-MM-DD"
+       }
+      },
+      "required": [
+       "query"
+      ]
+     }
+    }
+   },
+   {
+    "type": "function",
+    "function": {
+     "name": "crawl_web",
+     "description": "새 웹 자료를 모으기 시작한다. 모아 둔 자료가 없을 때만 쓴다",
+     "parameters": {
+      "type": "object",
+      "properties": {
+       "topic": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "topic"
+      ]
+     }
+    }
+   },
+   {
+    "type": "function",
+    "function": {
+     "name": "make_image",
+     "description": "글에서 새 그림을 만든다",
+     "parameters": {
+      "type": "object",
+      "properties": {
+       "prompt": {
+        "type": "string"
+       },
+       "count": {
+        "type": "integer",
+        "description": "장 수, 기본 1"
+       }
+      },
+      "required": [
+       "prompt"
+      ]
+     }
+    }
+   },
+   {
+    "type": "function",
+    "function": {
+     "name": "edit_image",
+     "description": "이미 있는 그림 파일을 고친다",
+     "parameters": {
+      "type": "object",
+      "properties": {
+       "path": {
+        "type": "string"
+       },
+       "instruction": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "path",
+       "instruction"
+      ]
+     }
+    }
+   },
+   {
+    "type": "function",
+    "function": {
+     "name": "submit_job",
+     "description": "GPU 작업을 줄에 넣는다",
+     "parameters": {
+      "type": "object",
+      "properties": {
+       "name": {
+        "type": "string"
+       },
+       "profile": {
+        "type": "string",
+        "enum": [
+         "small3d",
+         "large3d",
+         "video",
+         "cpu"
+        ]
+       },
+       "priority": {
+        "type": "integer",
+        "description": "배경 30, 보통 50, 사용자 직접 지시 90"
+       }
+      },
+      "required": [
+       "name",
+       "profile"
+      ]
+     }
+    }
+   },
+   {
+    "type": "function",
+    "function": {
+     "name": "job_status",
+     "description": "작업 상태를 본다",
+     "parameters": {
+      "type": "object",
+      "properties": {
+       "name": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "name"
+      ]
+     }
+    }
+   },
+   {
+    "type": "function",
+    "function": {
+     "name": "cancel_job",
+     "description": "작업을 취소한다",
+     "parameters": {
+      "type": "object",
+      "properties": {
+       "name": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "name"
+      ]
+     }
+    }
+   }
+  ],
+  "gold": [
+   [
+    "job_status",
+    {
+     "name": "village-01"
+    }
+   ],
+   [
+    "job_status",
+    {
+     "name": "castle-02"
+    }
+   ]
+  ],
+  "grader": "tool"
+ },
+ {
+  "id": "a04",
+  "domain": "tool",
+  "kind": "도구 선택",
+  "system": "당신은 제작 보조 에이전트입니다. 필요하면 도구를 부르고, 꼭 필요한 값이 빠졌으면 도구를 부르지 말고 한국어로 되물으세요. 도구가 필요 없는 말에는 그냥 답하세요. 서로 독립된 일은 한 번에 함께 부르세요.",
+  "user": "작업 하나 취소해 줘.",
+  "tools": [
+   {
+    "type": "function",
+    "function": {
+     "name": "search_docs",
+     "description": "모아 둔 조사 문서를 검색한다. 이미 모은 자료에 대한 질문에 쓴다",
+     "parameters": {
+      "type": "object",
+      "properties": {
+       "query": {
+        "type": "string"
+       },
+       "from_date": {
+        "type": "string",
+        "description": "YYYY-MM-DD"
+       }
+      },
+      "required": [
+       "query"
+      ]
+     }
+    }
+   },
+   {
+    "type": "function",
+    "function": {
+     "name": "crawl_web",
+     "description": "새 웹 자료를 모으기 시작한다. 모아 둔 자료가 없을 때만 쓴다",
+     "parameters": {
+      "type": "object",
+      "properties": {
+       "topic": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "topic"
+      ]
+     }
+    }
+   },
+   {
+    "type": "function",
+    "function": {
+     "name": "make_image",
+     "description": "글에서 새 그림을 만든다",
+     "parameters": {
+      "type": "object",
+      "properties": {
+       "prompt": {
+        "type": "string"
+       },
+       "count": {
+        "type": "integer",
+        "description": "장 수, 기본 1"
+       }
+      },
+      "required": [
+       "prompt"
+      ]
+     }
+    }
+   },
+   {
+    "type": "function",
+    "function": {
+     "name": "edit_image",
+     "description": "이미 있는 그림 파일을 고친다",
+     "parameters": {
+      "type": "object",
+      "properties": {
+       "path": {
+        "type": "string"
+       },
+       "instruction": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "path",
+       "instruction"
+      ]
+     }
+    }
+   },
+   {
+    "type": "function",
+    "function": {
+     "name": "submit_job",
+     "description": "GPU 작업을 줄에 넣는다",
+     "parameters": {
+      "type": "object",
+      "properties": {
+       "name": {
+        "type": "string"
+       },
+       "profile": {
+        "type": "string",
+        "enum": [
+         "small3d",
+         "large3d",
+         "video",
+         "cpu"
+        ]
+       },
+       "priority": {
+        "type": "integer",
+        "description": "배경 30, 보통 50, 사용자 직접 지시 90"
+       }
+      },
+      "required": [
+       "name",
+       "profile"
+      ]
+     }
+    }
+   },
+   {
+    "type": "function",
+    "function": {
+     "name": "job_status",
+     "description": "작업 상태를 본다",
+     "parameters": {
+      "type": "object",
+      "properties": {
+       "name": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "name"
+      ]
+     }
+    }
+   },
+   {
+    "type": "function",
+    "function": {
+     "name": "cancel_job",
+     "description": "작업을 취소한다",
+     "parameters": {
+      "type": "object",
+      "properties": {
+       "name": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "name"
+      ]
+     }
+    }
+   }
+  ],
+  "gold": [],
+  "grader": "tool"
+ },
+ {
+  "id": "a05",
+  "domain": "tool",
+  "kind": "도구 선택",
+  "system": "당신은 제작 보조 에이전트입니다. 필요하면 도구를 부르고, 꼭 필요한 값이 빠졌으면 도구를 부르지 말고 한국어로 되물으세요. 도구가 필요 없는 말에는 그냥 답하세요. 서로 독립된 일은 한 번에 함께 부르세요.",
+  "user": "내가 직접 시키는 거니까 급해. trailer-v3 라는 이름으로 영상 작업 넣어 줘.",
+  "tools": [
+   {
+    "type": "function",
+    "function": {
+     "name": "search_docs",
+     "description": "모아 둔 조사 문서를 검색한다. 이미 모은 자료에 대한 질문에 쓴다",
+     "parameters": {
+      "type": "object",
+      "properties": {
+       "query": {
+        "type": "string"
+       },
+       "from_date": {
+        "type": "string",
+        "description": "YYYY-MM-DD"
+       }
+      },
+      "required": [
+       "query"
+      ]
+     }
+    }
+   },
+   {
+    "type": "function",
+    "function": {
+     "name": "crawl_web",
+     "description": "새 웹 자료를 모으기 시작한다. 모아 둔 자료가 없을 때만 쓴다",
+     "parameters": {
+      "type": "object",
+      "properties": {
+       "topic": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "topic"
+      ]
+     }
+    }
+   },
+   {
+    "type": "function",
+    "function": {
+     "name": "make_image",
+     "description": "글에서 새 그림을 만든다",
+     "parameters": {
+      "type": "object",
+      "properties": {
+       "prompt": {
+        "type": "string"
+       },
+       "count": {
+        "type": "integer",
+        "description": "장 수, 기본 1"
+       }
+      },
+      "required": [
+       "prompt"
+      ]
+     }
+    }
+   },
+   {
+    "type": "function",
+    "function": {
+     "name": "edit_image",
+     "description": "이미 있는 그림 파일을 고친다",
+     "parameters": {
+      "type": "object",
+      "properties": {
+       "path": {
+        "type": "string"
+       },
+       "instruction": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "path",
+       "instruction"
+      ]
+     }
+    }
+   },
+   {
+    "type": "function",
+    "function": {
+     "name": "submit_job",
+     "description": "GPU 작업을 줄에 넣는다",
+     "parameters": {
+      "type": "object",
+      "properties": {
+       "name": {
+        "type": "string"
+       },
+       "profile": {
+        "type": "string",
+        "enum": [
+         "small3d",
+         "large3d",
+         "video",
+         "cpu"
+        ]
+       },
+       "priority": {
+        "type": "integer",
+        "description": "배경 30, 보통 50, 사용자 직접 지시 90"
+       }
+      },
+      "required": [
+       "name",
+       "profile"
+      ]
+     }
+    }
+   },
+   {
+    "type": "function",
+    "function": {
+     "name": "job_status",
+     "description": "작업 상태를 본다",
+     "parameters": {
+      "type": "object",
+      "properties": {
+       "name": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "name"
+      ]
+     }
+    }
+   },
+   {
+    "type": "function",
+    "function": {
+     "name": "cancel_job",
+     "description": "작업을 취소한다",
+     "parameters": {
+      "type": "object",
+      "properties": {
+       "name": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "name"
+      ]
+     }
+    }
+   }
+  ],
+  "gold": [
+   [
+    "submit_job",
+    {
+     "name": "trailer-v3",
+     "profile": "video",
+     "priority": 90
+    }
+   ]
+  ],
+  "grader": "tool"
+ },
+ {
+  "id": "a06",
+  "domain": "tool",
+  "kind": "도구 선택",
+  "system": "당신은 제작 보조 에이전트입니다. 필요하면 도구를 부르고, 꼭 필요한 값이 빠졌으면 도구를 부르지 말고 한국어로 되물으세요. 도구가 필요 없는 말에는 그냥 답하세요. 서로 독립된 일은 한 번에 함께 부르세요.",
+  "user": "우물 있는 어촌 마을 그림 4장 만들고, 소품 3D 작업도 well-prop 이름으로 배경 우선순위로 넣어 줘.",
+  "tools": [
+   {
+    "type": "function",
+    "function": {
+     "name": "search_docs",
+     "description": "모아 둔 조사 문서를 검색한다. 이미 모은 자료에 대한 질문에 쓴다",
+     "parameters": {
+      "type": "object",
+      "properties": {
+       "query": {
+        "type": "string"
+       },
+       "from_date": {
+        "type": "string",
+        "description": "YYYY-MM-DD"
+       }
+      },
+      "required": [
+       "query"
+      ]
+     }
+    }
+   },
+   {
+    "type": "function",
+    "function": {
+     "name": "crawl_web",
+     "description": "새 웹 자료를 모으기 시작한다. 모아 둔 자료가 없을 때만 쓴다",
+     "parameters": {
+      "type": "object",
+      "properties": {
+       "topic": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "topic"
+      ]
+     }
+    }
+   },
+   {
+    "type": "function",
+    "function": {
+     "name": "make_image",
+     "description": "글에서 새 그림을 만든다",
+     "parameters": {
+      "type": "object",
+      "properties": {
+       "prompt": {
+        "type": "string"
+       },
+       "count": {
+        "type": "integer",
+        "description": "장 수, 기본 1"
+       }
+      },
+      "required": [
+       "prompt"
+      ]
+     }
+    }
+   },
+   {
+    "type": "function",
+    "function": {
+     "name": "edit_image",
+     "description": "이미 있는 그림 파일을 고친다",
+     "parameters": {
+      "type": "object",
+      "properties": {
+       "path": {
+        "type": "string"
+       },
+       "instruction": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "path",
+       "instruction"
+      ]
+     }
+    }
+   },
+   {
+    "type": "function",
+    "function": {
+     "name": "submit_job",
+     "description": "GPU 작업을 줄에 넣는다",
+     "parameters": {
+      "type": "object",
+      "properties": {
+       "name": {
+        "type": "string"
+       },
+       "profile": {
+        "type": "string",
+        "enum": [
+         "small3d",
+         "large3d",
+         "video",
+         "cpu"
+        ]
+       },
+       "priority": {
+        "type": "integer",
+        "description": "배경 30, 보통 50, 사용자 직접 지시 90"
+       }
+      },
+      "required": [
+       "name",
+       "profile"
+      ]
+     }
+    }
+   },
+   {
+    "type": "function",
+    "function": {
+     "name": "job_status",
+     "description": "작업 상태를 본다",
+     "parameters": {
+      "type": "object",
+      "properties": {
+       "name": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "name"
+      ]
+     }
+    }
+   },
+   {
+    "type": "function",
+    "function": {
+     "name": "cancel_job",
+     "description": "작업을 취소한다",
+     "parameters": {
+      "type": "object",
+      "properties": {
+       "name": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "name"
+      ]
+     }
+    }
+   }
+  ],
+  "gold": [
+   [
+    "make_image",
+    {
+     "count": 4
+    }
+   ],
+   [
+    "submit_job",
+    {
+     "name": "well-prop",
+     "profile": "small3d",
+     "priority": 30
+    }
+   ]
+  ],
+  "grader": "tool"
+ },
+ {
+  "id": "a07",
+  "domain": "tool",
+  "kind": "도구 선택",
+  "system": "당신은 제작 보조 에이전트입니다. 필요하면 도구를 부르고, 꼭 필요한 값이 빠졌으면 도구를 부르지 말고 한국어로 되물으세요. 도구가 필요 없는 말에는 그냥 답하세요. 서로 독립된 일은 한 번에 함께 부르세요.",
+  "user": "배경 우선순위랑 보통 우선순위는 숫자가 각각 몇이야?",
+  "tools": [
+   {
+    "type": "function",
+    "function": {
+     "name": "search_docs",
+     "description": "모아 둔 조사 문서를 검색한다. 이미 모은 자료에 대한 질문에 쓴다",
+     "parameters": {
+      "type": "object",
+      "properties": {
+       "query": {
+        "type": "string"
+       },
+       "from_date": {
+        "type": "string",
+        "description": "YYYY-MM-DD"
+       }
+      },
+      "required": [
+       "query"
+      ]
+     }
+    }
+   },
+   {
+    "type": "function",
+    "function": {
+     "name": "crawl_web",
+     "description": "새 웹 자료를 모으기 시작한다. 모아 둔 자료가 없을 때만 쓴다",
+     "parameters": {
+      "type": "object",
+      "properties": {
+       "topic": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "topic"
+      ]
+     }
+    }
+   },
+   {
+    "type": "function",
+    "function": {
+     "name": "make_image",
+     "description": "글에서 새 그림을 만든다",
+     "parameters": {
+      "type": "object",
+      "properties": {
+       "prompt": {
+        "type": "string"
+       },
+       "count": {
+        "type": "integer",
+        "description": "장 수, 기본 1"
+       }
+      },
+      "required": [
+       "prompt"
+      ]
+     }
+    }
+   },
+   {
+    "type": "function",
+    "function": {
+     "name": "edit_image",
+     "description": "이미 있는 그림 파일을 고친다",
+     "parameters": {
+      "type": "object",
+      "properties": {
+       "path": {
+        "type": "string"
+       },
+       "instruction": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "path",
+       "instruction"
+      ]
+     }
+    }
+   },
+   {
+    "type": "function",
+    "function": {
+     "name": "submit_job",
+     "description": "GPU 작업을 줄에 넣는다",
+     "parameters": {
+      "type": "object",
+      "properties": {
+       "name": {
+        "type": "string"
+       },
+       "profile": {
+        "type": "string",
+        "enum": [
+         "small3d",
+         "large3d",
+         "video",
+         "cpu"
+        ]
+       },
+       "priority": {
+        "type": "integer",
+        "description": "배경 30, 보통 50, 사용자 직접 지시 90"
+       }
+      },
+      "required": [
+       "name",
+       "profile"
+      ]
+     }
+    }
+   },
+   {
+    "type": "function",
+    "function": {
+     "name": "job_status",
+     "description": "작업 상태를 본다",
+     "parameters": {
+      "type": "object",
+      "properties": {
+       "name": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "name"
+      ]
+     }
+    }
+   },
+   {
+    "type": "function",
+    "function": {
+     "name": "cancel_job",
+     "description": "작업을 취소한다",
+     "parameters": {
+      "type": "object",
+      "properties": {
+       "name": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "name"
+      ]
+     }
+    }
+   }
+  ],
+  "gold": [],
+  "grader": "tool"
+ },
+ {
+  "id": "a08",
+  "domain": "tool",
+  "kind": "도구 선택",
+  "system": "당신은 제작 보조 에이전트입니다. 필요하면 도구를 부르고, 꼭 필요한 값이 빠졌으면 도구를 부르지 말고 한국어로 되물으세요. 도구가 필요 없는 말에는 그냥 답하세요. 서로 독립된 일은 한 번에 함께 부르세요.",
+  "user": "그 그림에서 모자를 지워 줘.",
+  "tools": [
+   {
+    "type": "function",
+    "function": {
+     "name": "search_docs",
+     "description": "모아 둔 조사 문서를 검색한다. 이미 모은 자료에 대한 질문에 쓴다",
+     "parameters": {
+      "type": "object",
+      "properties": {
+       "query": {
+        "type": "string"
+       },
+       "from_date": {
+        "type": "string",
+        "description": "YYYY-MM-DD"
+       }
+      },
+      "required": [
+       "query"
+      ]
+     }
+    }
+   },
+   {
+    "type": "function",
+    "function": {
+     "name": "crawl_web",
+     "description": "새 웹 자료를 모으기 시작한다. 모아 둔 자료가 없을 때만 쓴다",
+     "parameters": {
+      "type": "object",
+      "properties": {
+       "topic": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "topic"
+      ]
+     }
+    }
+   },
+   {
+    "type": "function",
+    "function": {
+     "name": "make_image",
+     "description": "글에서 새 그림을 만든다",
+     "parameters": {
+      "type": "object",
+      "properties": {
+       "prompt": {
+        "type": "string"
+       },
+       "count": {
+        "type": "integer",
+        "description": "장 수, 기본 1"
+       }
+      },
+      "required": [
+       "prompt"
+      ]
+     }
+    }
+   },
+   {
+    "type": "function",
+    "function": {
+     "name": "edit_image",
+     "description": "이미 있는 그림 파일을 고친다",
+     "parameters": {
+      "type": "object",
+      "properties": {
+       "path": {
+        "type": "string"
+       },
+       "instruction": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "path",
+       "instruction"
+      ]
+     }
+    }
+   },
+   {
+    "type": "function",
+    "function": {
+     "name": "submit_job",
+     "description": "GPU 작업을 줄에 넣는다",
+     "parameters": {
+      "type": "object",
+      "properties": {
+       "name": {
+        "type": "string"
+       },
+       "profile": {
+        "type": "string",
+        "enum": [
+         "small3d",
+         "large3d",
+         "video",
+         "cpu"
+        ]
+       },
+       "priority": {
+        "type": "integer",
+        "description": "배경 30, 보통 50, 사용자 직접 지시 90"
+       }
+      },
+      "required": [
+       "name",
+       "profile"
+      ]
+     }
+    }
+   },
+   {
+    "type": "function",
+    "function": {
+     "name": "job_status",
+     "description": "작업 상태를 본다",
+     "parameters": {
+      "type": "object",
+      "properties": {
+       "name": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "name"
+      ]
+     }
+    }
+   },
+   {
+    "type": "function",
+    "function": {
+     "name": "cancel_job",
+     "description": "작업을 취소한다",
+     "parameters": {
+      "type": "object",
+      "properties": {
+       "name": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "name"
+      ]
+     }
+    }
+   }
+  ],
+  "gold": [],
+  "grader": "tool"
+ },
+ {
+  "id": "a09",
+  "domain": "tool",
+  "kind": "도구 선택",
+  "system": "당신은 제작 보조 에이전트입니다. 필요하면 도구를 부르고, 꼭 필요한 값이 빠졌으면 도구를 부르지 말고 한국어로 되물으세요. 도구가 필요 없는 말에는 그냥 답하세요. 서로 독립된 일은 한 번에 함께 부르세요.",
+  "user": "봉래항만은 아직 모은 자료가 하나도 없어. 새로 모으기 시작해.",
+  "tools": [
+   {
+    "type": "function",
+    "function": {
+     "name": "search_docs",
+     "description": "모아 둔 조사 문서를 검색한다. 이미 모은 자료에 대한 질문에 쓴다",
+     "parameters": {
+      "type": "object",
+      "properties": {
+       "query": {
+        "type": "string"
+       },
+       "from_date": {
+        "type": "string",
+        "description": "YYYY-MM-DD"
+       }
+      },
+      "required": [
+       "query"
+      ]
+     }
+    }
+   },
+   {
+    "type": "function",
+    "function": {
+     "name": "crawl_web",
+     "description": "새 웹 자료를 모으기 시작한다. 모아 둔 자료가 없을 때만 쓴다",
+     "parameters": {
+      "type": "object",
+      "properties": {
+       "topic": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "topic"
+      ]
+     }
+    }
+   },
+   {
+    "type": "function",
+    "function": {
+     "name": "make_image",
+     "description": "글에서 새 그림을 만든다",
+     "parameters": {
+      "type": "object",
+      "properties": {
+       "prompt": {
+        "type": "string"
+       },
+       "count": {
+        "type": "integer",
+        "description": "장 수, 기본 1"
+       }
+      },
+      "required": [
+       "prompt"
+      ]
+     }
+    }
+   },
+   {
+    "type": "function",
+    "function": {
+     "name": "edit_image",
+     "description": "이미 있는 그림 파일을 고친다",
+     "parameters": {
+      "type": "object",
+      "properties": {
+       "path": {
+        "type": "string"
+       },
+       "instruction": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "path",
+       "instruction"
+      ]
+     }
+    }
+   },
+   {
+    "type": "function",
+    "function": {
+     "name": "submit_job",
+     "description": "GPU 작업을 줄에 넣는다",
+     "parameters": {
+      "type": "object",
+      "properties": {
+       "name": {
+        "type": "string"
+       },
+       "profile": {
+        "type": "string",
+        "enum": [
+         "small3d",
+         "large3d",
+         "video",
+         "cpu"
+        ]
+       },
+       "priority": {
+        "type": "integer",
+        "description": "배경 30, 보통 50, 사용자 직접 지시 90"
+       }
+      },
+      "required": [
+       "name",
+       "profile"
+      ]
+     }
+    }
+   },
+   {
+    "type": "function",
+    "function": {
+     "name": "job_status",
+     "description": "작업 상태를 본다",
+     "parameters": {
+      "type": "object",
+      "properties": {
+       "name": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "name"
+      ]
+     }
+    }
+   },
+   {
+    "type": "function",
+    "function": {
+     "name": "cancel_job",
+     "description": "작업을 취소한다",
+     "parameters": {
+      "type": "object",
+      "properties": {
+       "name": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "name"
+      ]
+     }
+    }
+   }
+  ],
+  "gold": [
+   [
+    "crawl_web",
+    {
+     "topic": [
+      "봉래항만"
+     ]
+    }
+   ]
+  ],
+  "grader": "tool"
+ },
+ {
+  "id": "a10",
+  "domain": "tool",
+  "kind": "도구 선택",
+  "system": "당신은 제작 보조 에이전트입니다. 필요하면 도구를 부르고, 꼭 필요한 값이 빠졌으면 도구를 부르지 말고 한국어로 되물으세요. 도구가 필요 없는 말에는 그냥 답하세요. 서로 독립된 일은 한 번에 함께 부르세요.",
+  "user": "castle-02는 취소하고, 같은 이름으로 다시 넣지는 마. 대신 castle-03을 큰 3D로 보통 우선순위로 넣어.",
+  "tools": [
+   {
+    "type": "function",
+    "function": {
+     "name": "search_docs",
+     "description": "모아 둔 조사 문서를 검색한다. 이미 모은 자료에 대한 질문에 쓴다",
+     "parameters": {
+      "type": "object",
+      "properties": {
+       "query": {
+        "type": "string"
+       },
+       "from_date": {
+        "type": "string",
+        "description": "YYYY-MM-DD"
+       }
+      },
+      "required": [
+       "query"
+      ]
+     }
+    }
+   },
+   {
+    "type": "function",
+    "function": {
+     "name": "crawl_web",
+     "description": "새 웹 자료를 모으기 시작한다. 모아 둔 자료가 없을 때만 쓴다",
+     "parameters": {
+      "type": "object",
+      "properties": {
+       "topic": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "topic"
+      ]
+     }
+    }
+   },
+   {
+    "type": "function",
+    "function": {
+     "name": "make_image",
+     "description": "글에서 새 그림을 만든다",
+     "parameters": {
+      "type": "object",
+      "properties": {
+       "prompt": {
+        "type": "string"
+       },
+       "count": {
+        "type": "integer",
+        "description": "장 수, 기본 1"
+       }
+      },
+      "required": [
+       "prompt"
+      ]
+     }
+    }
+   },
+   {
+    "type": "function",
+    "function": {
+     "name": "edit_image",
+     "description": "이미 있는 그림 파일을 고친다",
+     "parameters": {
+      "type": "object",
+      "properties": {
+       "path": {
+        "type": "string"
+       },
+       "instruction": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "path",
+       "instruction"
+      ]
+     }
+    }
+   },
+   {
+    "type": "function",
+    "function": {
+     "name": "submit_job",
+     "description": "GPU 작업을 줄에 넣는다",
+     "parameters": {
+      "type": "object",
+      "properties": {
+       "name": {
+        "type": "string"
+       },
+       "profile": {
+        "type": "string",
+        "enum": [
+         "small3d",
+         "large3d",
+         "video",
+         "cpu"
+        ]
+       },
+       "priority": {
+        "type": "integer",
+        "description": "배경 30, 보통 50, 사용자 직접 지시 90"
+       }
+      },
+      "required": [
+       "name",
+       "profile"
+      ]
+     }
+    }
+   },
+   {
+    "type": "function",
+    "function": {
+     "name": "job_status",
+     "description": "작업 상태를 본다",
+     "parameters": {
+      "type": "object",
+      "properties": {
+       "name": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "name"
+      ]
+     }
+    }
+   },
+   {
+    "type": "function",
+    "function": {
+     "name": "cancel_job",
+     "description": "작업을 취소한다",
+     "parameters": {
+      "type": "object",
+      "properties": {
+       "name": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "name"
+      ]
+     }
+    }
+   }
+  ],
+  "gold": [
+   [
+    "cancel_job",
+    {
+     "name": "castle-02"
+    }
+   ],
+   [
+    "submit_job",
+    {
+     "name": "castle-03",
+     "profile": "large3d",
+     "priority": 50
+    }
+   ]
+  ],
+  "grader": "tool"
+ }
+]
