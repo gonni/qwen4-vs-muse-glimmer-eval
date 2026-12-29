@@ -61,7 +61,7 @@ while i<len(lines):
     m=re.match(r"!\[(.*?)\]\((.*?)\)",l)
     if m: o.append('<figure>'+(open(P(m[2])).read() if m[2].endswith(".svg") else f'<img src="{m[2]}" alt="{html.escape(m[1])}">')+'</figure>'); i+=1; continue
     m=re.match(r"(#+) (.*)",l)
-    if m: o.append(f"<h{len(m[1])}>{inl(m[2])}</h{len(m[1])}>"); i+=1; continue
+    if m: o.append(f'<h{len(m[1])} id="{re.sub(r"[^0-9a-z가-힣_-]","",m[2].lower().replace(" ","-"))}">{inl(m[2])}</h{len(m[1])}>'); i+=1; continue
     if l.startswith("|"):
         r=[]
         while i<len(lines) and lines[i].startswith("|"): r.append([c.strip() for c in lines[i].strip("|").split("|")]); i+=1

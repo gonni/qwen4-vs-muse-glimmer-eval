@@ -20,7 +20,7 @@
 <path d="M130,247h566.0a4,4 0 0 1 4,4v7a4,4 0 0 1 -4,4h-566.0z" fill="#f47230"><title>Muse Glimmer 1.5 · 그림 검수: 100.0</title></path><text x="706.0" y="259" font-size="11.5" fill="#191919">100</text>
 <text x="120" y="297" font-size="13" fill="#191919" text-anchor="end">코딩</text>
 <path d="M130,276h479.4a4,4 0 0 1 4,4v7a4,4 0 0 1 -4,4h-479.4z" fill="#257de0"><title>Qwen4-35B-A3B · 코딩: 84.8</title></path><text x="619.4" y="288" font-size="11.5" fill="#191919">85</text>
-<path d="M130,293h566.0a4,4 0 0 1 4,4v7a4,4 0 0 1 -4,4h-566.0z" fill="#f47230"><title>Muse Glimmer 1.5 · 코딩: 100.0</title></path><text x="706.0" y="305" font-size="11.5" fill="#191919">100</text>
+<path d="M130,293h548.9a4,4 0 0 1 4,4v7a4,4 0 0 1 -4,4h-548.9z" fill="#f47230"><title>Muse Glimmer 1.5 · 코딩: 97.0</title></path><text x="688.9" y="305" font-size="11.5" fill="#191919">97</text>
 <text x="120" y="343" font-size="13" fill="#191919" text-anchor="end">에이전트 코딩</text>
 <path d="M130,322h566.0a4,4 0 0 1 4,4v7a4,4 0 0 1 -4,4h-566.0z" fill="#257de0"><title>Qwen4-35B-A3B · 에이전트 코딩: 100.0</title></path><text x="706.0" y="334" font-size="11.5" fill="#191919">100</text>
 <path d="M130,339h566.0a4,4 0 0 1 4,4v7a4,4 0 0 1 -4,4h-566.0z" fill="#f47230"><title>Muse Glimmer 1.5 · 에이전트 코딩: 100.0</title></path><text x="706.0" y="351" font-size="11.5" fill="#191919">100</text>

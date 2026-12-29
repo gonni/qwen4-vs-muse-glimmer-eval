@@ -8,7 +8,7 @@
 <line x1="700.0" x2="700.0" y1="86" y2="456" stroke="#e9e9e9"/><text x="700.0" y="472" font-size="11" fill="#666" text-anchor="middle">100</text>
 <text x="120" y="113" font-size="13" fill="#191919" text-anchor="end">문서 추론</text>
 <path d="M130,92h518.7a4,4 0 0 1 4,4v7a4,4 0 0 1 -4,4h-518.7z" fill="#257de0"><title>Qwen4-35B-A3B · 문서 추론: 91.7</title></path><text x="658.7" y="104" font-size="11.5" fill="#191919">92</text>
-<path d="M130,109h542.1a4,4 0 0 1 4,4v7a4,4 0 0 1 -4,4h-542.1z" fill="#f47230"><title>Muse Glimmer 1.5 · 문서 추론: 95.8</title></path><text x="682.1" y="121" font-size="11.5" fill="#191919">96</text>
+<path d="M130,109h534.1a4,4 0 0 1 4,4v7a4,4 0 0 1 -4,4h-534.1z" fill="#f47230"><title>Muse Glimmer 1.5 · 문서 추론: 94.4</title></path><text x="674.1" y="121" font-size="11.5" fill="#191919">94</text>
 <text x="120" y="159" font-size="13" fill="#191919" text-anchor="end">긴 문맥</text>
 <path d="M130,138h494.8a4,4 0 0 1 4,4v7a4,4 0 0 1 -4,4h-494.8z" fill="#257de0"><title>Qwen4-35B-A3B · 긴 문맥: 87.5</title></path><text x="634.8" y="150" font-size="11.5" fill="#191919">88</text>
 <path d="M130,155h566.0a4,4 0 0 1 4,4v7a4,4 0 0 1 -4,4h-566.0z" fill="#f47230"><title>Muse Glimmer 1.5 · 긴 문맥: 100.0</title></path><text x="706.0" y="167" font-size="11.5" fill="#191919">100</text>
